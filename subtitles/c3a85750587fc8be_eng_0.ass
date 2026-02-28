@@ -1,0 +1,311 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 768
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:49.60,0:00:52.64,Default,,0,0,0,,Hey, I've got an idea!
+Dialogue: 0,0:00:52.76,0:00:54.16,Default,,0,0,0,,You do?!
+Dialogue: 0,0:00:54.28,0:00:57.64,Default,,0,0,0,,Yeah! Let's have fun!
+Dialogue: 0,0:00:57.76,0:00:59.16,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:00:59.28,0:01:03.36,Default,,0,0,0,,We could invite everyone!
+Dialogue: 0,0:01:24.44,0:01:25.68,Default,,0,0,0,,Look!
+Dialogue: 0,0:01:25.80,0:01:29.08,Default,,0,0,0,,We found the happy crown!
+Dialogue: 0,0:01:29.20,0:01:30.92,Default,,0,0,0,,Finding the happy crown
+Dialogue: 0,0:01:31.04,0:01:33.76,Default,,0,0,0,,makes me happy!
+Dialogue: 0,0:01:34.60,0:01:37.12,Default,,0,0,0,,What should we do now?
+Dialogue: 0,0:01:38.52,0:01:40.84,Default,,0,0,0,,Let's have more fun!
+Dialogue: 0,0:01:40.96,0:01:43.48,Default,,0,0,0,,With everyone!
+Dialogue: 0,0:01:53.96,0:01:58.40,Default,,0,0,0,,It's beautiful! Because it's true!
+Dialogue: 0,0:02:08.04,0:02:10.36,Default,,0,0,0,,I don't know.\NWhat do you want to do?
+Dialogue: 0,0:02:10.48,0:02:13.44,Default,,0,0,0,,I know... let's sing\Nand dance like dummies.
+Dialogue: 0,0:02:15.28,0:02:18.12,Default,,0,0,0,,Aah! I can't believe\Nwe sat through that junk.
+Dialogue: 0,0:02:18.28,0:02:20.52,Default,,0,0,0,,I thought it was wonderful.
+Dialogue: 0,0:02:20.64,0:02:22.32,Default,,0,0,0,,I can't wait till the second part
+Dialogue: 0,0:02:22.44,0:02:24.00,Default,,0,0,0,,of the double feature starts!
+Dialogue: 0,0:02:24.16,0:02:25.80,Default,,0,0,0,,I'd rather have my arms ripped off
+Dialogue: 0,0:02:25.92,0:02:27.12,Default,,0,0,0,,and jammed into my ears
+Dialogue: 0,0:02:27.24,0:02:29.36,Default,,0,0,0,,than sit through more of that crud.
+Dialogue: 0,0:02:29.48,0:02:31.32,Default,,0,0,0,,Oh, it wasn't that bad, Numbuh 4.
+Dialogue: 0,0:02:31.48,0:02:33.12,Default,,0,0,0,,I thought it was pretty\Nfaithful to the book.
+Dialogue: 0,0:02:33.36,0:02:35.04,Default,,0,0,0,,The next one's about to start.
+Dialogue: 0,0:02:35.20,0:02:36.64,Default,,0,0,0,,Might as well get in there.
+Dialogue: 0,0:02:36.76,0:02:39.28,Default,,0,0,0,,Ugh! I'll see you babies later.
+Dialogue: 0,0:02:39.40,0:02:41.76,Default,,0,0,0,,I'm gonna go check out\Na real movie.
+Dialogue: 0,0:02:45.40,0:02:47.28,Default,,0,0,0,,One for the special screening of
+Dialogue: 0,0:02:47.40,0:02:49.48,Default,,0,0,0,,- "Violence: The movie," please.\N- Hmm?
+Dialogue: 0,0:02:50.32,0:02:51.28,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:53.60,0:02:55.64,Default,,0,0,0,,Now, there's the movie for me.
+Dialogue: 0,0:02:57.08,0:03:00.56,Default,,0,0,0,,Ahem! Uh, one for\Nthat violent movie, please.
+Dialogue: 0,0:03:00.88,0:03:02.68,Default,,0,0,0,,No, no can do, kid.
+Dialogue: 0,0:03:02.80,0:03:04.24,Default,,0,0,0,,That movie is rated "R".
+Dialogue: 0,0:03:04.36,0:03:06.20,Default,,0,0,0,,For adults only.
+Dialogue: 0,0:03:06.40,0:03:07.56,Default,,0,0,0,,Stupid grown-ups
+Dialogue: 0,0:03:07.68,0:03:09.80,Default,,0,0,0,,trying to keep\Nthe good stuff for themselves.
+Dialogue: 0,0:03:21.16,0:03:23.60,Default,,0,0,0,,All right!\NThat was easier than I...
+Dialogue: 0,0:03:24.36,0:03:25.80,Default,,0,0,0,,Oh, gosh, kiddo,
+Dialogue: 0,0:03:25.96,0:03:27.44,Default,,0,0,0,,this isn't the movie for you,
+Dialogue: 0,0:03:27.56,0:03:29.96,Default,,0,0,0,,but I know just where you belong.
+Dialogue: 0,0:03:30.56,0:03:31.80,Default,,0,0,0,,In you go, little partner.
+Dialogue: 0,0:03:31.92,0:03:33.56,Default,,0,0,0,,Enjoy the show!
+Dialogue: 0,0:03:35.64,0:03:38.96,Default,,0,0,0,,Let's have super-duper more fun
+Dialogue: 0,0:03:39.08,0:03:40.84,Default,,0,0,0,,with everyone!
+Dialogue: 0,0:03:42.16,0:03:43.64,Default,,0,0,0,,Let me out of here!
+Dialogue: 0,0:03:49.72,0:03:52.16,Default,,0,0,0,,Stupid baby movies!
+Dialogue: 0,0:03:53.68,0:03:55.52,Default,,0,0,0,,"Violence: The movie," please.
+Dialogue: 0,0:03:55.96,0:03:57.00,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:04:00.24,0:04:00.96,Default,,0,0,0,,Hi.
+Dialogue: 0,0:04:02.12,0:04:04.48,Default,,0,0,0,,One for\N"Violence: The movie," please.
+Dialogue: 0,0:04:09.04,0:04:10.68,Default,,0,0,0,,Enjoy the show, Admiral.
+Dialogue: 0,0:04:10.84,0:04:13.56,Default,,0,0,0,,Thank you, my good...\NWhoa-ohh-ohh!
+Dialogue: 0,0:04:20.76,0:04:22.04,Default,,0,0,0,,Your ticket, sir?
+Dialogue: 0,0:04:23.08,0:04:23.96,Default,,0,0,0,,Gulp.
+Dialogue: 0,0:04:37.44,0:04:38.96,Default,,0,0,0,,Let me get that for you.
+Dialogue: 0,0:04:39.20,0:04:41.12,Default,,0,0,0,,Here you go.\NNow let's get in there.
+Dialogue: 0,0:04:41.24,0:04:42.84,Default,,0,0,0,,We don't want\Nto miss a minute, do we?
+Dialogue: 0,0:04:42.96,0:04:44.20,Default,,0,0,0,,Oh, no way.
+Dialogue: 0,0:04:45.00,0:04:47.00,Default,,0,0,0,,Sure thing, fellow adult.
+Dialogue: 0,0:04:48.72,0:04:51.04,Default,,0,0,0,,Wow. It sure is packed.
+Dialogue: 0,0:04:51.28,0:04:53.08,Default,,0,0,0,,Hey, there's a couple of seats.
+Dialogue: 0,0:04:53.20,0:04:54.88,Default,,0,0,0,,Uh, excuse me. Sorry.
+Dialogue: 0,0:04:55.44,0:04:57.20,Default,,0,0,0,,Pardon me. Excuse us.
+Dialogue: 0,0:04:57.40,0:04:59.96,Default,,0,0,0,,You know,\Nthis is my first time here.
+Dialogue: 0,0:05:00.08,0:05:01.96,Default,,0,0,0,,- Me too.\N- Cool!
+Dialogue: 0,0:05:02.36,0:05:04.24,Default,,0,0,0,,Oh, boy, oh, boy! Here we go.
+Dialogue: 0,0:05:05.96,0:05:08.52,Default,,0,0,0,,Hey, where's the movie?
+Dialogue: 0,0:05:08.64,0:05:09.72,Default,,0,0,0,,Movie?
+Dialogue: 0,0:05:10.52,0:05:12.64,Default,,0,0,0,,All right, everybody,\Nthe coast is clear.
+Dialogue: 0,0:05:18.08,0:05:19.92,Default,,0,0,0,,Mr. Wink and Mr. Fibb?
+Dialogue: 0,0:05:20.80,0:05:22.24,Default,,0,0,0,,Knight Brace?
+Dialogue: 0,0:05:22.96,0:05:25.48,Default,,0,0,0,,Count Spankulot?\NThe Great Puttinsky?
+Dialogue: 0,0:05:26.16,0:05:28.04,Default,,0,0,0,,Megamom and Destructodad.
+Dialogue: 0,0:05:28.16,0:05:32.40,Default,,0,0,0,,"R" -rated movies are really\Nsupervillain meeting places?
+Dialogue: 0,0:05:32.52,0:05:34.64,Default,,0,0,0,,Isn't this the coolest?
+Dialogue: 0,0:05:35.28,0:05:38.16,Default,,0,0,0,,Uh, yeah... real cool.
+Dialogue: 0,0:05:41.12,0:05:42.44,Default,,0,0,0,,Okay, okay,
+Dialogue: 0,0:05:42.56,0:05:44.12,Default,,0,0,0,,let's get this meeting started.
+Dialogue: 0,0:05:44.24,0:05:46.28,Default,,0,0,0,,Today's topic is, as usual,
+Dialogue: 0,0:05:46.40,0:05:49.24,Default,,0,0,0,,the utter destruction\Nof The Kids Next Door.
+Dialogue: 0,0:05:51.60,0:05:53.80,Default,,0,0,0,,So the floor is open.
+Dialogue: 0,0:05:53.92,0:05:55.32,Default,,0,0,0,,Any ideas?
+Dialogue: 0,0:05:59.36,0:06:00.36,Default,,0,0,0,,Come on!
+Dialogue: 0,0:06:00.48,0:06:02.56,Default,,0,0,0,,You're villains, for pete's sake.
+Dialogue: 0,0:06:02.68,0:06:05.48,Default,,0,0,0,,You've got to have some kind\Nof evil plans or something.
+Dialogue: 0,0:06:05.60,0:06:06.92,Default,,0,0,0,,Wish me luck, pal.
+Dialogue: 0,0:06:07.04,0:06:08.28,Default,,0,0,0,,Oh, oh, oh!
+Dialogue: 0,0:06:08.40,0:06:11.28,Default,,0,0,0,,Oh, jeez. Anybody else?
+Dialogue: 0,0:06:11.40,0:06:13.04,Default,,0,0,0,,I know, I know! Come on!
+Dialogue: 0,0:06:13.16,0:06:15.16,Default,,0,0,0,,- I know! Pick me, pick me!\N- All right.
+Dialogue: 0,0:06:15.28,0:06:17.00,Default,,0,0,0,,- Toilenator, you're up.\N- Jeez!
+Dialogue: 0,0:06:17.36,0:06:18.40,Default,,0,0,0,,Yes!
+Dialogue: 0,0:06:18.52,0:06:19.64,Default,,0,0,0,,I suggest we,
+Dialogue: 0,0:06:19.84,0:06:23.04,Default,,0,0,0,,uh, somehow capture\None of the stupider
+Dialogue: 0,0:06:23.16,0:06:24.20,Default,,0,0,0,,Kids Next Door
+Dialogue: 0,0:06:24.32,0:06:26.76,Default,,0,0,0,,Like Numbuh 4. He's stupid.
+Dialogue: 0,0:06:26.92,0:06:28.44,Default,,0,0,0,,- Oh yes.\N- Numbuh 4 is stupid.
+Dialogue: 0,0:06:28.56,0:06:30.28,Default,,0,0,0,,They can't be talking about me.
+Dialogue: 0,0:06:30.40,0:06:31.96,Default,,0,0,0,,It's just not...
+Dialogue: 0,0:06:32.12,0:06:34.52,Default,,0,0,0,,We could capture him\Nand use him for bait
+Dialogue: 0,0:06:34.64,0:06:36.60,Default,,0,0,0,,to trap the rest of\NThe Kids Next Door
+Dialogue: 0,0:06:36.72,0:06:38.88,Default,,0,0,0,,and destroy them.
+Dialogue: 0,0:06:42.92,0:06:45.76,Default,,0,0,0,,Say, that's not a bad plan,\NToilenator.
+Dialogue: 0,0:06:45.88,0:06:48.96,Default,,0,0,0,,Especially the part about\Nthat stupid Numbuh 4.
+Dialogue: 0,0:06:49.80,0:06:53.16,Default,,0,0,0,,Uh, can I go\Nto the bathroom, please?
+Dialogue: 0,0:06:53.88,0:06:56.24,Default,,0,0,0,,Of course.\NYou don't have to ask permission.
+Dialogue: 0,0:06:56.36,0:06:57.72,Default,,0,0,0,,You're not a kid, you know.
+Dialogue: 0,0:06:57.84,0:06:58.60,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:07:00.08,0:07:00.96,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:07:01.40,0:07:02.76,Default,,0,0,0,,Pardon me. Excuse me.
+Dialogue: 0,0:07:02.88,0:07:04.00,Default,,0,0,0,,- Oh!\N- Ah!
+Dialogue: 0,0:07:04.12,0:07:05.88,Default,,0,0,0,,Sorry. My fault entirely.
+Dialogue: 0,0:07:07.08,0:07:08.60,Default,,0,0,0,,- Excuse me.\N- Whoa!
+Dialogue: 0,0:07:11.16,0:07:12.08,Default,,0,0,0,,What?
+Dialogue: 0,0:07:12.24,0:07:15.20,Default,,0,0,0,,You never seen a guy\Ngoing to the bathroom before?
+Dialogue: 0,0:07:16.04,0:07:18.04,Default,,0,0,0,,It's that stupid one!
+Dialogue: 0,0:07:28.84,0:07:30.68,Default,,0,0,0,,Good job, big brother.
+Dialogue: 0,0:07:30.96,0:07:32.72,Default,,0,0,0,,So, trying to spy
+Dialogue: 0,0:07:32.84,0:07:35.88,Default,,0,0,0,,at a super-secret-villains-only\Nstrategy meeting, huh?
+Dialogue: 0,0:07:36.28,0:07:40.20,Default,,0,0,0,,Any last requests, K.N. done for?
+Dialogue: 0,0:07:41.48,0:07:44.52,Default,,0,0,0,,Um... chewy pellets?
+Dialogue: 0,0:07:44.68,0:07:45.72,Default,,0,0,0,,Typical.
+Dialogue: 0,0:07:45.92,0:07:48.36,Default,,0,0,0,,All you stupid kids\Nthink about is candy.
+Dialogue: 0,0:07:48.68,0:07:50.40,Default,,0,0,0,,Hey, candy guy, get over here.
+Dialogue: 0,0:07:55.04,0:07:57.12,Default,,0,0,0,,Here's your chewy pellets, brat.
+Dialogue: 0,0:07:57.24,0:07:58.64,Default,,0,0,0,,I hope you enjoy them.
+Dialogue: 0,0:07:58.76,0:08:00.52,Default,,0,0,0,,They'll be your last.
+Dialogue: 0,0:08:10.16,0:08:11.28,Default,,0,0,0,,Get him!
+Dialogue: 0,0:08:11.40,0:08:12.28,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:39.96,0:08:41.36,Default,,0,0,0,,So long, suckers!
+Dialogue: 0,0:08:41.76,0:08:45.08,Default,,0,0,0,,Nobody calls me... stupid?
+Dialogue: 0,0:08:59.04,0:09:01.56,Default,,0,0,0,,Hold as many cruddy meetings\Nas you want,
+Dialogue: 0,0:09:01.68,0:09:04.52,Default,,0,0,0,,but you're no match for Numbuh 4
+Dialogue: 0,0:09:04.64,0:09:07.32,Default,,0,0,0,,of The Kids Next Door!
+Dialogue: 0,0:09:07.92,0:09:09.08,Default,,0,0,0,,Stupid adults.
+Dialogue: 0,0:09:09.56,0:09:11.40,Default,,0,0,0,,What a bunch of loser-- whoa!
+Dialogue: 0,0:09:11.52,0:09:15.16,Default,,0,0,0,,You... you jerk!
+Dialogue: 0,0:09:15.28,0:09:17.44,Default,,0,0,0,,This was the best day of my life!
+Dialogue: 0,0:09:18.00,0:09:19.72,Default,,0,0,0,,Everyone loved my plan,
+Dialogue: 0,0:09:19.84,0:09:22.80,Default,,0,0,0,,and I actually thought\NI'd made a friend!
+Dialogue: 0,0:09:23.76,0:09:25.72,Default,,0,0,0,,But now my plan is ruined
+Dialogue: 0,0:09:25.84,0:09:28.48,Default,,0,0,0,,because it turns out\Nmy so-called friend
+Dialogue: 0,0:09:28.60,0:09:31.72,Default,,0,0,0,,is my greatest enemy!
+Dialogue: 0,0:09:31.84,0:09:33.64,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:09:33.76,0:09:35.84,Default,,0,0,0,,Sorry?
+Dialogue: 0,0:09:35.96,0:09:39.64,Default,,0,0,0,,I'm going to flush you!
+Dialogue: 0,0:09:48.32,0:09:50.56,Default,,0,0,0,,I-I did it!
+Dialogue: 0,0:09:50.96,0:09:52.76,Default,,0,0,0,,I've captured Numbuh 4!
+Dialogue: 0,0:09:52.92,0:09:55.60,Default,,0,0,0,,I'm the bestest, bestest ever!
+Dialogue: 0,0:09:55.72,0:09:56.76,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:09:56.88,0:09:59.24,Default,,0,0,0,,- You oughta be in the movies.\N- Huh?
+Dialogue: 0,0:09:59.44,0:10:02.56,Default,,0,0,0,,Oh, well, I always thought\NI'd make a great actor...
+Dialogue: 0,0:10:02.80,0:10:05.16,Default,,0,0,0,,You know, the romantic-lead\Nkind of a role,
+Dialogue: 0,0:10:05.28,0:10:07.88,Default,,0,0,0,,kind of like that...\NHey, what are you doing?
+Dialogue: 0,0:10:11.96,0:10:13.64,Default,,0,0,0,,I hate you.
+Dialogue: 0,0:10:14.72,0:10:15.72,Default,,0,0,0,,Look out!
+Dialogue: 0,0:10:17.32,0:10:18.20,Default,,0,0,0,,Pain!
+Dialogue: 0,0:10:19.72,0:10:21.20,Default,,0,0,0,,I'm gonna kill you!
+Dialogue: 0,0:10:28.44,0:10:29.44,Default,,0,0,0,,There you are.
+Dialogue: 0,0:10:29.56,0:10:31.20,Default,,0,0,0,,So, how was the movie, Numbuh 4?
+Dialogue: 0,0:10:31.32,0:10:32.68,Default,,0,0,0,,Did it have enough action for you?
+Dialogue: 0,0:10:32.88,0:10:34.40,Default,,0,0,0,,Eh, it was all right.
+Dialogue: 0,0:10:34.56,0:10:36.60,Default,,0,0,0,,Adult movies are overrated.
+Dialogue: 0,0:10:36.92,0:10:38.72,Default,,0,0,0,,Well, our movie was great!
+Dialogue: 0,0:10:38.84,0:10:41.84,Default,,0,0,0,,The rainbow monkeys found\Na magic bouncing ball,
+Dialogue: 0,0:10:41.96,0:10:43.40,Default,,0,0,0,,and they bounced it,\Nand they were happy,
+Dialogue: 0,0:10:43.52,0:10:44.92,Default,,0,0,0,,and then...\Noh, and then they bounced it,
+Dialogue: 0,0:10:45.04,0:10:47.80,Default,,0,0,0,,and they sang, and then\Nthey were even more happy.
+Dialogue: 0,0:10:47.92,0:10:49.96,Default,,0,0,0,,And then they bounced it,\Nand they danced, too!
+Dialogue: 0,0:11:12.56,0:11:13.84,Default,,0,0,0,,Surprise!
+Dialogue: 0,0:11:17.60,0:11:21.24,Default,,0,0,0,,Yay! Scary surprise!
+Dialogue: 0,0:11:21.52,0:11:23.64,Default,,0,0,0,,Happy birthday, Numbuh 3.\NMake a wish.
+Dialogue: 0,0:11:23.84,0:11:26.00,Default,,0,0,0,,And, as per\NKids Next Door tradition,
+Dialogue: 0,0:11:26.12,0:11:27.44,Default,,0,0,0,,we'll make it happen.
+Dialogue: 0,0:11:31.36,0:11:33.56,Default,,0,0,0,,She probably wished\Nto go pick flowers.
+Dialogue: 0,0:11:33.88,0:11:35.48,Default,,0,0,0,,Yeah, with a pony.
+Dialogue: 0,0:11:39.24,0:11:40.08,Default,,0,0,0,,I know!
+Dialogue: 0,0:11:40.20,0:11:42.68,Default,,0,0,0,,I want to lead a mission!
+Dialogue: 0,0:11:43.00,0:11:45.04,Default,,0,0,0,,You gotta be kidding me.
+Dialogue: 0,0:11:45.16,0:11:47.92,Default,,0,0,0,,Numbuh 1, she can't possibly\Nlead a mission.
+Dialogue: 0,0:11:48.04,0:11:49.64,Default,,0,0,0,,- Can, too!\N- Can not!
+Dialogue: 0,0:11:49.76,0:11:51.56,Default,,0,0,0,,- Can, too!\N- Can not!
+Dialogue: 0,0:11:51.68,0:11:54.24,Default,,0,0,0,,You'd mess up the mission\Nbefore it even started!
+Dialogue: 0,0:11:58.92,0:12:01.88,Default,,0,0,0,,I want to lead a mission!
+Dialogue: 0,0:12:02.40,0:12:05.64,Default,,0,0,0,,Um, actually, it just so happens
+Dialogue: 0,0:12:05.76,0:12:08.80,Default,,0,0,0,,that I know the perfect\Nsuper dangerous mission
+Dialogue: 0,0:12:08.92,0:12:10.08,Default,,0,0,0,,that needs to be done.
+Dialogue: 0,0:12:10.72,0:12:11.80,Default,,0,0,0,,You do?
+Dialogue: 0,0:12:11.92,0:12:12.76,Default,,0,0,0,,We do?
+Dialogue: 0,0:12:12.88,0:12:14.36,Default,,0,0,0,,Um, of course.
+Dialogue: 0,0:12:14.48,0:12:17.64,Default,,0,0,0,,My only concern is that this\Nmission might be too perilous,
+Dialogue: 0,0:12:17.76,0:12:20.64,Default,,0,0,0,,too dangerously, excitingly,\Nthrillingly dangerous.
+Dialogue: 0,0:12:20.76,0:12:22.40,Default,,0,0,0,,Do you think you can handle it?
+Dialogue: 0,0:12:47.16,0:12:48.64,Default,,0,0,0,,Yay!
+Dialogue: 0,0:12:51.72,0:12:54.60,Default,,0,0,0,,Come on! Come on! Come on!
+Dialogue: 0,0:12:55.28,0:12:56.28,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:12:59.48,0:13:00.48,Default,,0,0,0,,Phew!
+Dialogue: 0,0:13:00.84,0:13:03.16,Default,,0,0,0,,Nice piece of work, Numbuh 1!
+Dialogue: 0,0:13:03.28,0:13:05.16,Default,,0,0,0,,Making her think\Nthat buying a kid's meal
+Dialogue: 0,0:13:05.28,0:13:07.68,Default,,0,0,0,,is a mission, was pretty slick.
+Dialogue: 0,0:13:08.00,0:13:09.36,Default,,0,0,0,,Well, I had to do something.
+Dialogue: 0,0:13:09.48,0:13:11.16,Default,,0,0,0,,She is a member of the team.
+Dialogue: 0,0:13:12.36,0:13:14.24,Default,,0,0,0,,Well, while we're waiting,
+Dialogue: 0,0:13:14.36,0:13:15.76,Default,,0,0,0,,scoop me, baby.
+Dialogue: 0,0:13:18.56,0:13:20.36,Default,,0,0,0,,Um... hello?
+Dialogue: 0,0:13:20.76,0:13:21.64,Default,,0,0,0,,Hello?
+Dialogue: 0,0:13:21.76,0:13:22.96,Default,,0,0,0,,Excuse me!
+Dialogue: 0,0:13:23.08,0:13:26.20,Default,,0,0,0,,How may I serve you?
+Dialogue: 0,0:13:26.32,0:13:27.72,Default,,0,0,0,,I'm on a mission.
+Dialogue: 0,0:13:29.60,0:13:31.64,Default,,0,0,0,,An important mission.
+Dialogue: 0,0:13:31.76,0:13:33.48,Default,,0,0,0,,Oh, well!
+Dialogue: 0,0:13:33.60,0:13:37.52,Default,,0,0,0,,You'd be perfect\Nfor one of my kid's meals.
+Dialogue: 0,0:13:37.64,0:13:39.12,Default,,0,0,0,,That's why I'm here!
+Dialogue: 0,0:13:39.24,0:13:40.96,Default,,0,0,0,,Has it got a good surprise?
+Dialogue: 0,0:13:43.44,0:13:46.08,Default,,0,0,0,,Oh, I think so.
+Dialogue: 0,0:13:50.00,0:13:51.76,Default,,0,0,0,,What's taking her so long?
+Dialogue: 0,0:13:51.88,0:13:53.92,Default,,0,0,0,,Must be a long line in there.
+Dialogue: 0,0:14:17.20,0:14:18.56,Default,,0,0,0,,I don't believe this!
+Dialogue: 0,0:14:18.68,0:14:20.84,Default,,0,0,0,,She can't even buy\Na lousy kid's meal!
+Dialogue: 0,0:14:25.36,0:14:26.92,Default,,0,0,0,,What happened?
+Dialogue: 0,0:14:27.08,0:14:31.08,Default,,0,0,0,,So, did you like my surprise?
+Dialogue: 0,0:14:32.60,0:14:33.92,Default,,0,0,0,,Oh, goody!
+Dialogue: 0,0:14:34.04,0:14:36.08,Default,,0,0,0,,My first customer!
+Dialogue: 0,0:14:36.40,0:14:38.52,Default,,0,0,0,,Welcome to Burger Frenzy.
+Dialogue: 0,0:14:38.64,0:14:40.80,Default,,0,0,0,,How may I help you, hmm?
+Dialogue: 0,0:14:43.08,0:14:44.76,Default,,0,0,0,,One kid's meal coming up.
+Dialogue: 0,0:14:45.36,0:14:46.56,Default,,0,0,0,,Drive through, please.
+Dialogue: 0,0:14:51.00,0:14:51.88,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:14:52.04,0:14:53.48,Default,,0,0,0,,Have we eaten here before?
+Dialogue: 0,0:14:53.60,0:14:55.72,Default,,0,0,0,,Nah. It just opened. Why?
+Dialogue: 0,0:14:56.20,0:14:57.44,Default,,0,0,0,,Well, look at the sign...
+Dialogue: 0,0:14:57.56,0:15:00.04,Default,,0,0,0,,"Try our new kid's meal."
+Dialogue: 0,0:15:00.16,0:15:01.96,Default,,0,0,0,,Kid's meal contains one drink,
+Dialogue: 0,0:15:02.08,0:15:04.68,Default,,0,0,0,,one toy and one kid on a bun!
+Dialogue: 0,0:15:04.88,0:15:06.08,Default,,0,0,0,,That's really weird.
+Dialogue: 0,0:15:06.20,0:15:07.40,Default,,0,0,0,,Maybe it's a typo.
+Dialogue: 0,0:15:24.68,0:15:27.16,Default,,0,0,0,,Oh, and here you go-go-giddly-go.
+Dialogue: 0,0:15:39.60,0:15:41.32,Default,,0,0,0,,Who'd want to eat a kid?
+Dialogue: 0,0:15:41.44,0:15:43.64,Default,,0,0,0,,Maybe it's goat meat.
+Dialogue: 0,0:15:44.04,0:15:45.12,Default,,0,0,0,,Cool.
+Dialogue: 0,0:15:45.24,0:15:47.24,Default,,0,0,0,,Check out that minivan\Nfull of sharks.
+Dialogue: 0,0:15:47.64,0:15:48.88,Default,,0,0,0,,Sharks?
+Dialogue: 0,0:15:49.04,0:15:51.68,Default,,0,0,0,,Kids Next Door back to the ship!
+Dialogue: 0,0:16:10.00,0:16:11.88,Default,,0,0,0,,- Drive! Come on!\N- Hey, come on!
+Dialogue: 0,0:16:12.08,0:16:13.64,Default,,0,0,0,,What was I thinking?
+Dialogue: 0,0:16:13.76,0:16:15.64,Default,,0,0,0,,How could I let her\Ngo in there alone?
+Dialogue: 0,0:16:15.76,0:16:16.96,Default,,0,0,0,,Don't worry, Numbuh 4.
+Dialogue: 0,0:16:17.08,0:16:19.36,Default,,0,0,0,,Numbuh 3's resourceful.\NShe'll pull through.
+Dialogue: 0,0:16:19.88,0:16:20.72,Default,,0,0,0,,Yeah, right.
+Dialogue: 0,0:16:20.84,0:16:24.28,Default,,0,0,0,,She couldn't fight her way\Nout of a cardboard box.
+Dialogue: 0,0:16:25.20,0:16:27.12,Default,,0,0,0,,Numbuh 2, step on it!
+Dialogue: 0,0:16:41.80,0:16:42.92,Default,,0,0,0,,Get out of the way,
+Dialogue: 0,0:16:43.12,0:16:46.64,Default,,0,0,0,,'cause Numbuh 5\Nis going fishing, baby!
+Dialogue: 0,0:16:55.24,0:16:56.56,Default,,0,0,0,,Nice shot, Numbuh 5.
+Dialogue: 0,0:16:56.68,0:16:57.96,Default,,0,0,0,,Now reel him in.
+Dialogue: 0,0:17:08.16,0:17:10.20,Default,,0,0,0,,Numbuh 2, we need altitude, now!
+Dialogue: 0,0:17:10.60,0:17:11.80,Default,,0,0,0,,Roger that.
+Dialogue: 0,0:17:21.84,0:17:24.48,Default,,0,0,0,,Need... some... help up in here.
+Dialogue: 0,0:17:24.60,0:17:25.64,Default,,0,0,0,,I'm on it.
+Dialogue: 0,0:17:41.20,0:17:43.48,Default,,0,0,0,,Numbuh 4! Hold on!
+Dialogue: 0,0:17:47.60,0:17:48.48,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:17:48.60,0:17:51.68,Default,,0,0,0,,Ohh, I think I got it!
+Dialogue: 0,0:17:56.28,0:17:59.84,Default,,0,0,0,,Whoa, it's a big one, but I got it!
+Dialogue: 0,0:18:15.20,0:18:16.88,Default,,0,0,0,,Hang on, Numbuh 3!
+Dialogue: 0,0:18:30.32,0:18:32.12,Default,,0,0,0,,Come on, come on! Reload it!
+Dialogue: 0,0:18:32.24,0:18:34.00,Default,,0,0,0,,I'm reloading it!
+Dialogue: 0,0:18:36.72,0:18:38.88,Default,,0,0,0,,They're heading for the water!
+Dialogue: 0,0:18:49.56,0:18:51.12,Default,,0,0,0,,Take the shot, Numbuh 5.
+Dialogue: 0,0:18:52.48,0:18:54.96,Default,,0,0,0,,Take the shot!
+Dialogue: 0,0:18:58.44,0:19:01.20,Default,,0,0,0,,Noooooooooo!
+Dialogue: 0,0:19:11.56,0:19:14.52,Default,,0,0,0,,Numbuh 3!
+Dialogue: 0,0:19:16.60,0:19:18.64,Default,,0,0,0,,Oh, Chester, you genius,
+Dialogue: 0,0:19:18.76,0:19:21.16,Default,,0,0,0,,you've finally come up\Nwith a foolproof plan
+Dialogue: 0,0:19:21.28,0:19:23.40,Default,,0,0,0,,to make oodles of cash.
+Dialogue: 0,0:19:24.64,0:19:26.44,Default,,0,0,0,,As long as there are stupid kids
+Dialogue: 0,0:19:26.56,0:19:29.84,Default,,0,0,0,,and hungry sharks, I'll be rich!
+Dialogue: 0,0:19:36.52,0:19:39.92,Default,,0,0,0,,Could I... get you... meal... shark.
+Dialogue: 0,0:19:40.04,0:19:42.60,Default,,0,0,0,,Do you understand what this means?
+Dialogue: 0,0:19:42.84,0:19:45.20,Default,,0,0,0,,They'll want their money back.
+Dialogue: 0,0:19:46.20,0:19:49.32,Default,,0,0,0,,Time to finish my birthday mission!
+Dialogue: 0,0:19:50.68,0:19:52.68,Default,,0,0,0,,This time, I'll deep-fry you
+Dialogue: 0,0:19:52.84,0:19:55.12,Default,,0,0,0,,before you're burgered!
+Dialogue: 0,0:20:09.96,0:20:12.52,Default,,0,0,0,,Oh, my eyes!
+Dialogue: 0,0:20:12.84,0:20:14.04,Default,,0,0,0,,Bye-bye!
+Dialogue: 0,0:20:16.96,0:20:18.36,Default,,0,0,0,,No!
+Dialogue: 0,0:20:20.92,0:20:23.00,Default,,0,0,0,,No! No!
+Dialogue: 0,0:20:23.52,0:20:25.08,Default,,0,0,0,,Hold the onions.
+Dialogue: 0,0:20:26.28,0:20:27.32,Default,,0,0,0,,Cheque, please.
+Dialogue: 0,0:20:35.84,0:20:37.00,Default,,0,0,0,,Hi, guys!
+Dialogue: 0,0:20:41.68,0:20:43.12,Default,,0,0,0,,That was the super funnest
+Dialogue: 0,0:20:43.24,0:20:45.80,Default,,0,0,0,,extra dangerous\Nbirthday mission ever!
+Dialogue: 0,0:20:47.16,0:20:49.88,Default,,0,0,0,,Oh, ho, ho. Oh, ho, ho.
+Dialogue: 0,0:20:50.16,0:20:51.60,Default,,0,0,0,,What happened?
+Dialogue: 0,0:20:53.00,0:20:54.76,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:20:55.88,0:20:57.40,Default,,0,0,0,,No! No!
